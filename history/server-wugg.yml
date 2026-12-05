@@ -1,7 +1,7 @@
 url: http://game.worldunited.gg:8080/Engine.svc/GetServerInformation
 status: down
 code: 400
-responseTime: 261
-lastUpdated: 2026-12-04T20:35:44.287Z
+responseTime: 160
+lastUpdated: 2026-12-05T20:12:27.312Z
 startTime: 2025-03-15T08:31:16.693Z
 generator: Upptime <https://github.com/upptime/upptime>
