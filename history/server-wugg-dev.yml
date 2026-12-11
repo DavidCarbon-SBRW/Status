@@ -1,7 +1,7 @@
 url: $SRV_WUGG_DEV/GetServerInformation
 status: down
 code: 400
-responseTime: 68
-lastUpdated: 2026-12-10T02:49:39.100Z
+responseTime: 15
+lastUpdated: 2026-12-11T05:43:58.254Z
 startTime: 2025-03-15T08:31:22.569Z
 generator: Upptime <https://github.com/upptime/upptime>
